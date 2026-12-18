@@ -1,1 +1,20 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f2f4f5"/>
+  <ellipse cx="400" cy="520" rx="180" ry="30" fill="#d6dadd"/>
+  <!-- тело -->
+  <ellipse cx="400" cy="400" rx="140" ry="90" fill="#6f4e37"/>
+  <!-- голова -->
+  <circle cx="400" cy="280" r="80" fill="#8a5a2b"/>
+  <!-- уши -->
+  <ellipse cx="330" cy="230" rx="30" ry="55" fill="#6f4e37"/>
+  <ellipse cx="470" cy="230" rx="30" ry="55" fill="#6f4e37"/>
+  <!-- морда -->
+  <ellipse cx="400" cy="310" rx="45" ry="35" fill="#e8d8c3"/>
+  <!-- нос -->
+  <ellipse cx="400" cy="300" rx="15" ry="10" fill="#222"/>
+  <!-- глаза -->
+  <circle cx="370" cy="270" r="8" fill="#222"/>
+  <circle cx="430" cy="270" r="8" fill="#222"/>
+  <!-- язык -->
+  <ellipse cx="400" cy="335" rx="10" ry="14" fill="#e77"/>
+</svg>
