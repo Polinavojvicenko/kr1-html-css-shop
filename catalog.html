@@ -36,24 +36,20 @@
           <div class="filters__group">
             <label class="filters__label" for="filter-breed">Порода</label>
             <select id="filter-breed" class="order-form__select">
-              <option>Любая</option>
-              <option>Метис</option>
-              <option>Хаски</option>
-              <option>Овчарка</option>
+              <option value="all">Любая</option>
+              <option value="metis">Метис</option>
+              <option value="husky">Хаски</option>
+              <option value="shepherd">Овчарка</option>
             </select>
           </div>
-          <div class="filters__group">
-            <label class="filters__label" for="filter-age">Возраст до</label>
-            <input id="filter-age" type="range" min="1" max="10" value="5">
-          </div>
-          <button type="button" class="button" disabled>Применить</button>
+          <button type="button" class="button" id="apply-filter">Применить</button>
         </aside>
 
         <section aria-label="Список собак">
           <div class="product-grid">
-            <article class="product-card">
+            <article class="product-card" data-breed="metis">
               <span class="product-card__badge product-card__badge--hit">Хит</span>
-              <img class="product-card__image" src="images/dog.svg" alt="Пёс Мило">
+              <img class="product-card__image" src="images/dog-1.svg" alt="Пёс Мило">
               <div class="product-card__content">
                 <h3 class="product-card__title">Мило</h3>
                 <p>Метис, 2 года.</p>
@@ -62,9 +58,9 @@
               </div>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" data-breed="husky">
               <span class="product-card__badge product-card__badge--new">Новинка</span>
-              <img class="product-card__image" src="images/dog.svg" alt="Собака Луна">
+              <img class="product-card__image" src="images/dog-2.svg" alt="Собака Луна">
               <div class="product-card__content">
                 <h3 class="product-card__title">Луна</h3>
                 <p>Хаски, 3 года.</p>
@@ -73,8 +69,8 @@
               </div>
             </article>
 
-            <article class="product-card">
-              <img class="product-card__image" src="images/dog.svg" alt="Пёс Рекс">
+            <article class="product-card" data-breed="shepherd">
+              <img class="product-card__image" src="images/dog-3.svg" alt="Пёс Рекс">
               <div class="product-card__content">
                 <h3 class="product-card__title">Рекс</h3>
                 <p>Овчарка, 5 лет.</p>
@@ -83,9 +79,9 @@
               </div>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" data-breed="metis">
               <span class="product-card__badge">Скидка</span>
-              <img class="product-card__image" src="images/dog.svg" alt="Собака Белла">
+              <img class="product-card__image" src="images/dog-4.svg" alt="Собака Белла">
               <div class="product-card__content">
                 <h3 class="product-card__title">Белла</h3>
                 <p>Метис, 4 года.</p>
@@ -104,5 +100,7 @@
   </footer>
 
   <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
