@@ -23,12 +23,12 @@
 HTML5, CSS3, минимальный JavaScript.
 
 ## Ссылка на GitHub Pages
-https://username.github.io/kr1-html-css-shop/
+[https://username.github.io/kr1-html-css-shop/](https://github.com/Polinavojvicenko/kr1-html-css-shop/edit/main/README.md)
 
 ## Самостоятельные доработки
 - Собственная тема проекта — приют собак.
 - Бейджи «Хит», «Новинка», «Скидка» через `position: absolute`.
-- Sticky-фильтры каталога.
+- Sticky-фильтры каталога.в
 - Sticky-шапка и фиксированная кнопка «Наверх».
 - CSS Grid для каталога и сетки карточек, Flex — для меню и преимуществ.
 - БЭМ-именование классов (`product-card__badge`, `order-form__field` и т. д.).
