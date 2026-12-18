@@ -18,3 +18,33 @@ if (form && message) {
     }
   });
 }
+
+/* Фильтр по породе в каталоге */
+const applyFilter = document.getElementById('apply-filter');
+const breedSelect = document.getElementById('filter-breed');
+const cards = document.querySelectorAll('.product-grid .product-card');
+
+if (applyFilter && breedSelect) {
+  applyFilter.addEventListener('click', () => {
+    const selected = breedSelect.value;
+
+    cards.forEach((card) => {
+      const breed = card.dataset.breed;
+      if (selected === 'all' || breed === selected) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+}
+
+/* Модальное окно поддержки приюта (если добавишь на главной) */
+const supportDialog = document.getElementById('support-dialog');
+const supportOpen = document.getElementById('open-support-dialog');
+const supportClose = document.getElementById('close-support-dialog');
+
+if (supportDialog && supportOpen && supportClose) {
+  supportOpen.addEventListener('click', () => supportDialog.showModal());
+  supportClose.addEventListener('click', () => supportDialog.close());
+}
