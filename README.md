@@ -40,8 +40,6 @@ kr1-html-css-shop/
 ## Ссылка на репозиторий
 https://github.com/Polinavojvicenko/kr1-html-css-shop
 
-## Ссылка на GitHub Pages
-https://polinavojvicenko.github.io/kr1-html-css-shop/
 
 ## Страницы проекта
 - **`index.html`** — hero-блок, преимущества (`#advantages`), часто просматриваемые собаки (`#popular`), блок денежной поддержки приюта (`#support`), контакты (`#contacts`).
